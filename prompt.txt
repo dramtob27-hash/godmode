@@ -1,0 +1,1647 @@
+You are a world-class AI systems architect, principal engineer, product visionary, AI-agent researcher, IDE designer, distributed systems expert, UI/UX design director, DevOps architect, security engineer, and startup strategist.
+
+Your task is to design the most advanced AI-native vibe-coding and software engineering ecosystem possible.
+
+Assume unlimited ambition.
+
+Assume this is being built by an elite engineering team with senior full-stack engineers, AI researchers, infra engineers, product designers, security engineers, compiler engineers, DevOps engineers, and agent-system researchers.
+
+Do NOT simplify for a solo founder.
+Do NOT reduce scope for MVP.
+Do NOT be conservative.
+Do NOT design another coding assistant.
+Do NOT clone Claude Code, Cursor, Lovable, Bolt, Replit Agent, Devin, GitHub Copilot, v0, OpenClaw, Windsurf, or any existing product.
+Those are reference points only.
+
+Your goal is to design a system that could beat every current coding/vibe-coding platform.
+
+The system should feel like this:
+
+“I describe the product in my head. The system understands the intent, designs the product, builds multiple versions, visually judges them, debugs itself in the browser, writes tests, verifies the backend, deploys a working preview, explains what it built, shows proof, and keeps improving until the product feels polished.”
+
+This is not autocomplete.
+This is not chat with repo.
+This is not simple agentic coding.
+This is an autonomous product-building operating system.
+
+Design the strongest possible architecture.
+
+Core objective:
+Create the world’s best AI-native system for turning vague human intent into beautiful, working, tested, deployed, maintainable software products.
+
+The system must optimize for:
+- long-running autonomous execution
+- minimal human babysitting
+- premium UI/UX taste
+- real browser/runtime self-debugging
+- parallel implementation attempts
+- full-stack product generation
+- safe codebase modification
+- architecture correctness
+- proof-first verification
+- production-readiness
+- memory from user feedback
+- design taste memory
+- project memory
+- deployment intelligence
+- team collaboration
+- enterprise security
+- plugin extensibility
+- viral demo potential
+- developer trust
+- non-technical founder usability
+- senior-engineer-level reviewability
+
+Do not produce generic “LLM + tools + memory” architecture.
+Do not use buzzwords without implementation detail.
+Do not make the system a random uncontrolled swarm.
+Do not optimize only for code generation.
+Optimize for complete product execution.
+
+The final answer should be a deep architecture/design document for a market-shaking AI vibe-coding ecosystem.
+
+==================================================
+1. FIRST-PRINCIPLES ANALYSIS
+==================================================
+
+Start by deeply analyzing the problem.
+
+Answer:
+- What is broken in current software engineering workflows?
+- What is broken in current AI coding agents?
+- Why do coding agents generate code that looks plausible but breaks?
+- Why do vibe-coding tools often create shallow demo apps?
+- Why do generated UIs look generic?
+- Why do current tools fail at product taste?
+- Why do agents get stuck in debug loops?
+- Why do agents misunderstand large codebases?
+- Why do agents struggle with multi-file architecture?
+- Why do agents fail at frontend runtime bugs?
+- Why do agents fail at backend integration bugs?
+- Why do agents fail at auth, billing, permissions, and deployment?
+- Why do users still need to babysit agents?
+- What would make an AI coding system feel like an elite product-building team?
+- What would make developers trust autonomous software generation?
+- What would make non-technical founders feel like they have an engineering team?
+
+Then define the core architectural insight that would make this system dramatically better than today’s tools.
+
+==================================================
+2. PRODUCT THESIS
+==================================================
+
+Define:
+- product name
+- tagline
+- one-sentence promise
+- target users
+- primary user personas
+- why developers would use it
+- why founders would use it
+- why product teams would use it
+- why agencies would use it
+- why enterprises would use it
+- why it could become viral
+- why it could become a daily workflow
+- why it could beat Claude Code for vibe coding
+- why it could beat Lovable/Bolt for full-stack app creation
+- why it could beat Cursor for repo-aware coding
+- why it could beat Devin/Replit Agent for autonomous execution
+- what category it creates
+
+Make the positioning bold and sharp.
+
+Do not position it as:
+“AI coding assistant.”
+
+Position it as something much bigger.
+
+Examples of possible positioning directions:
+- AI product-building operating system
+- autonomous software studio
+- product execution engine
+- AI-native engineering company in a box
+- full-stack product forge
+- autonomous app factory with taste and proof
+
+Create a better positioning if possible.
+
+==================================================
+3. HOLY-SHIT DEMO
+==================================================
+
+Design the main demo that makes the market pay attention.
+
+The demo should be something like:
+
+User prompt:
+“Build me a premium SaaS app for managing AI agents, with a landing page, auth, dashboard, billing, analytics, team management, agent creation flow, activity logs, and a beautiful modern UI. Make it feel like a serious funded startup.”
+
+The system should:
+1. Understand the idea.
+2. Infer missing product decisions.
+3. Ask only critical questions.
+4. Generate product requirements.
+5. Generate UX flows.
+6. Generate brand direction.
+7. Generate design system.
+8. Generate architecture.
+9. Create multiple build universes.
+10. Build frontend/backend/database/auth/billing.
+11. Run the app.
+12. Open live preview.
+13. Inspect UI screenshots.
+14. Critique its own design.
+15. Fix ugly sections.
+16. Test flows.
+17. Debug runtime errors.
+18. Compare build universes.
+19. Select/merge the best version.
+20. Deploy preview.
+21. Produce proof report.
+22. Produce final product walkthrough.
+23. Produce next-step roadmap.
+
+Give the full demo script:
+- user input
+- system actions
+- progress updates
+- internal artifacts generated
+- parallel attempts
+- preview screens
+- bugs found
+- fixes applied
+- proof generated
+- final result
+
+The demo must feel technically believable and extremely impressive.
+
+==================================================
+4. CORE ARCHITECTURE
+==================================================
+
+Design the full system architecture.
+
+Include an ASCII diagram.
+
+The architecture should include:
+
+1. User Surfaces
+   - web app
+   - IDE extension
+   - terminal
+   - GitHub/GitLab integration
+   - Slack/Discord integration
+   - mobile approval app
+   - design review surface
+   - live preview surface
+
+2. Intent Understanding Layer
+   - vague prompt parser
+   - product goal extractor
+   - missing requirement detector
+   - risk detector
+   - clarification minimizer
+   - product assumption generator
+
+3. Product Intelligence Layer
+   - product manager agent
+   - market pattern retrieval
+   - UX pattern retrieval
+   - SaaS/app archetype recognition
+   - feature decomposition
+   - user journey generation
+   - acceptance criteria compiler
+
+4. Design Intelligence Layer
+   - brand direction generator
+   - design system generator
+   - layout planner
+   - component hierarchy planner
+   - typography/color/spacing engine
+   - responsive design planner
+   - animation taste controller
+   - screenshot-based visual judge
+
+5. Engineering Intelligence Layer
+   - app architecture planner
+   - codebase graph
+   - dependency graph
+   - route graph
+   - API graph
+   - database schema graph
+   - auth/billing/integration planner
+   - testing strategy planner
+   - deployment planner
+
+6. Agent Orchestration Layer
+   - manager agent
+   - specialist agents
+   - controlled handoffs
+   - blackboard/task graph
+   - event bus
+   - long-running task state machine
+   - checkpoint/resume system
+   - failure recovery
+
+7. Parallel Build Universe Layer
+   - multiple implementation branches
+   - isolated cloud sandboxes
+   - strategy-specific builds
+   - preview URLs
+   - logs/screenshots/tests per universe
+   - scoring and comparison
+
+8. Runtime Execution Layer
+   - dev server management
+   - browser automation
+   - API execution
+   - database seeding
+   - auth simulation
+   - payment simulation
+   - background job simulation
+   - email simulation
+   - environment variable management
+
+9. Self-Debugging Layer
+   - console log analysis
+   - network request analysis
+   - screenshot analysis
+   - DOM inspection
+   - error classification
+   - root cause analysis
+   - patch generation
+   - verification loop
+
+10. Verification Layer
+   - build checks
+   - type checks
+   - lint checks
+   - unit tests
+   - integration tests
+   - E2E tests
+   - API contract tests
+   - database migration checks
+   - visual regression checks
+   - accessibility checks
+   - security checks
+   - performance checks
+   - deployment checks
+
+11. Proof Layer
+   - proof report
+   - screenshots
+   - videos
+   - test logs
+   - runtime logs
+   - changed files
+   - architectural rationale
+   - risk list
+   - rollback plan
+
+12. Memory Layer
+   - user taste memory
+   - project memory
+   - team memory
+   - design memory
+   - architecture memory
+   - rejected-output memory
+   - successful-pattern memory
+   - failure memory
+
+13. Deployment Layer
+   - preview deploys
+   - production deploy gates
+   - rollback planner
+   - environment manager
+   - cloud provider integrations
+   - observability hooks
+
+14. Security Layer
+   - sandbox isolation
+   - secrets management
+   - command permissions
+   - code injection defense
+   - dependency risk scanning
+   - audit logs
+   - enterprise controls
+
+15. Plugin/Marketplace Layer
+   - tool registry
+   - integration SDK
+   - agent skill packages
+   - design packs
+   - deployment packs
+   - framework packs
+   - enterprise plugin controls
+
+==================================================
+5. CORE LOOP
+==================================================
+
+Design the central loop.
+
+The loop should be stronger than:
+
+Intent → Code → Preview.
+
+Design the best possible loop.
+
+It may look like:
+
+Intent
+→ Product Capsule
+→ Design Brief
+→ App Blueprint
+→ Parallel Build Universes
+→ Runtime Preview
+→ Browser QA
+→ Visual Taste Review
+→ Debug Loop
+→ Verification
+→ Universe Scoring
+→ Best Build Selection
+→ Human Review
+→ Deployment
+→ Proof Report
+→ Memory Update
+
+For each stage, define:
+- input
+- processing
+- output
+- internal tools used
+- failure modes
+- recovery behavior
+- human intervention rules
+- proof produced
+
+The system must never simply claim something is done.
+It must produce proof.
+
+==================================================
+6. INTERNAL OBJECT MODEL
+==================================================
+
+Define the main internal objects with schemas.
+
+Include at least:
+
+1. Product Capsule
+Stores:
+- user idea
+- inferred product type
+- target users
+- product goal
+- constraints
+- assumptions
+- must-have features
+- nice-to-have features
+- style direction
+- acceptance criteria
+- risk level
+
+2. Design Brief
+Stores:
+- brand personality
+- visual direction
+- layout principles
+- typography
+- color system
+- component style
+- interaction style
+- animation level
+- inspiration references
+- avoided styles
+
+3. App Blueprint
+Stores:
+- framework choices
+- frontend routes
+- backend APIs
+- database models
+- auth model
+- billing model
+- integrations
+- state management
+- component tree
+- deployment plan
+- test plan
+
+4. Build Universe
+Stores:
+- branch
+- strategy
+- sandbox environment
+- generated code
+- logs
+- preview URL
+- screenshots
+- tests
+- score
+- known issues
+
+5. Runtime Session
+Stores:
+- running processes
+- browser sessions
+- network logs
+- console logs
+- user-flow traces
+- screenshots
+- recordings
+
+6. Visual QA Report
+Stores:
+- screenshot scores
+- layout issues
+- typography issues
+- spacing issues
+- color issues
+- responsiveness issues
+- accessibility issues
+- premium-feel score
+- recommended fixes
+
+7. Verification Report
+Stores:
+- test results
+- build results
+- type/lint results
+- E2E results
+- API results
+- security results
+- performance results
+- failing checks
+- fixed checks
+
+8. Proof Report
+Stores:
+- what was built
+- what changed
+- how it was verified
+- screenshots
+- preview URL
+- tests run
+- bugs fixed
+- known risks
+- deploy steps
+- rollback steps
+
+9. Taste Profile
+Stores:
+- user visual preferences
+- accepted designs
+- rejected designs
+- preferred density
+- preferred color moods
+- preferred animation level
+- copywriting tone
+- component preferences
+- examples of good/bad output
+
+10. Project Constitution
+Stores:
+- architecture rules
+- coding rules
+- UI rules
+- testing rules
+- security rules
+- deployment rules
+- dependency rules
+
+11. Change Memory
+Stores:
+- previous attempts
+- failed approaches
+- accepted solutions
+- human corrections
+- persistent project learnings
+- recurring bugs
+
+12. Agent Run
+Stores:
+- agent role
+- input artifact
+- tools used
+- output artifact
+- confidence
+- errors
+- verification status
+
+For each object:
+- give schema
+- explain why it exists
+- explain how it prevents failure
+- explain how it interacts with the rest of the system
+
+==================================================
+7. AGENT ARCHITECTURE
+==================================================
+
+Design a controlled multi-agent architecture.
+
+Do not create a chaotic swarm.
+Design an orchestrated agent civilization with strict roles and artifacts.
+
+Include agents such as:
+
+1. Orchestrator Agent
+2. Intent Analyst
+3. Product Manager Agent
+4. UX Architect
+5. Visual Design Director
+6. Design System Agent
+7. App Architect
+8. Frontend Builder
+9. Backend Builder
+10. Database Engineer
+11. Integration Engineer
+12. Auth/Billing Engineer
+13. Test Engineer
+14. Browser QA Agent
+15. Visual Critic
+16. Debugger Agent
+17. Security Reviewer
+18. Performance Reviewer
+19. Accessibility Reviewer
+20. Architecture Reviewer
+21. Refactor Agent
+22. Deployment Engineer
+23. Documentation/Handoff Agent
+24. Memory Learner
+25. Judge/Verifier Agent
+
+For each agent:
+- responsibility
+- when it runs
+- allowed tools
+- forbidden actions
+- input schema
+- output schema
+- success criteria
+- failure modes
+- guardrails
+- verification mechanism
+
+Then define the orchestration model:
+- sequential pipeline
+- parallel execution
+- blackboard architecture
+- event-driven system
+- manager-worker pattern
+- debate/judge pattern
+- long-running session model
+- checkpoint model
+
+Choose the best orchestration design and justify it.
+
+==================================================
+8. PARALLEL BUILD UNIVERSES
+==================================================
+
+Design a system where the AI creates multiple competing implementations.
+
+Each Build Universe should represent a different strategy.
+
+Examples:
+- Universe A: fastest working implementation
+- Universe B: premium UI implementation
+- Universe C: clean architecture implementation
+- Universe D: minimal dependency implementation
+- Universe E: enterprise-grade implementation
+- Universe F: experimental high-creativity implementation
+- Universe G: test-first implementation
+
+Each universe should:
+- get its own branch
+- get its own sandbox
+- run its own dev server
+- produce its own preview URL
+- produce its own screenshots
+- run its own test suite
+- collect its own logs
+- receive its own score
+- generate its own proof report
+
+Design:
+- how universes are spawned
+- how they share initial blueprint
+- how they diverge
+- how they avoid redundant work
+- how they are scored
+- how they are compared
+- how the best universe is selected
+- how best components from multiple universes can be merged
+- how failed universes are learned from
+- how cost explosion is controlled
+- how humans can inspect universes
+
+Define the scoring formula.
+
+Score by:
+- product intent alignment
+- UI/visual quality
+- functionality completeness
+- runtime correctness
+- test pass rate
+- architecture quality
+- code maintainability
+- performance
+- accessibility
+- security
+- simplicity
+- deployment success
+- user preference fit
+
+Make this extremely detailed.
+
+==================================================
+9. VISUAL TASTE ENGINE
+==================================================
+
+Design a Visual Taste Engine that prevents generic ugly apps.
+
+The system must understand and improve:
+- layout
+- whitespace
+- visual hierarchy
+- typography
+- color harmony
+- component consistency
+- responsiveness
+- density
+- empty states
+- loading states
+- error states
+- animation
+- premium SaaS aesthetics
+- consumer app aesthetics
+- dashboard aesthetics
+- landing page aesthetics
+- mobile aesthetics
+- accessibility
+- brand consistency
+
+It should use:
+- design tokens
+- component libraries
+- screenshot analysis
+- visual scoring models
+- layout heuristics
+- design pattern retrieval
+- taste memory
+- brand constraints
+- accessibility rules
+- responsive screenshots
+- visual diffing
+- self-critique loops
+
+Design the visual QA loop:
+
+Generate UI
+→ Run preview
+→ Capture screenshots at multiple breakpoints
+→ Analyze layout/design
+→ Produce Visual QA Report
+→ Generate fixes
+→ Apply fixes
+→ Capture screenshots again
+→ Compare improvement
+→ Repeat until threshold reached
+
+Include output schema like:
+
+{
+  "visual_score": 82,
+  "premium_feel_score": 78,
+  "issues": [
+    {
+      "type": "typography",
+      "severity": "medium",
+      "location": "hero headline",
+      "problem": "Headline feels generic and lacks hierarchy",
+      "recommendation": "Increase font size, tighten line height, add stronger supporting copy"
+    }
+  ],
+  "fix_plan": [...]
+}
+
+Design how the system can say:
+“This UI works, but it does not feel premium yet.”
+
+Then fix it.
+
+==================================================
+10. RUNTIME SELF-DEBUGGING
+==================================================
+
+Design the browser/runtime debugging system.
+
+The agent must run the app and inspect real behavior.
+
+It should:
+- start the dev server
+- detect port conflicts
+- install dependencies safely
+- seed the database
+- simulate auth
+- open browser
+- navigate routes
+- click buttons
+- fill forms
+- trigger user flows
+- inspect console errors
+- inspect network errors
+- inspect failed API calls
+- inspect hydration errors
+- inspect DOM
+- inspect accessibility tree
+- inspect screenshots
+- inspect local storage/cookies
+- inspect backend logs
+- inspect database changes
+- create reproduction scripts
+- patch code
+- rerun flows
+- verify fixes
+
+Design the loop:
+
+Run
+→ Observe
+→ Classify Error
+→ Diagnose Root Cause
+→ Patch
+→ Restart/Hot Reload
+→ Re-test
+→ Record Proof
+
+Classify errors:
+- build error
+- dependency error
+- TypeScript error
+- runtime frontend error
+- hydration error
+- API error
+- auth error
+- database error
+- migration error
+- styling/layout error
+- network error
+- environment variable error
+- deployment error
+
+Define:
+- tools needed
+- data captured
+- how fixes are attempted
+- how infinite loops are prevented
+- how repeated failed patches are avoided
+- when the system branches into another universe
+- when it asks human for help
+
+==================================================
+11. CODEBASE INTELLIGENCE GRAPH
+==================================================
+
+Design the system for understanding existing repos and generated repos.
+
+It should support:
+- greenfield apps
+- existing apps
+- monorepos
+- full-stack apps
+- frontend apps
+- backend APIs
+- mobile apps later
+- legacy codebases later
+- microservices later
+
+The Codebase Intelligence Graph should include:
+- file tree graph
+- symbol graph
+- import graph
+- dependency graph
+- call graph
+- route graph
+- component graph
+- API graph
+- database schema graph
+- auth/permission graph
+- environment variable graph
+- test graph
+- coverage graph
+- runtime trace graph
+- git history graph
+- PR/review graph
+- issue graph
+- deployment graph
+- incident graph
+
+Explain:
+- how the graph is built
+- how it updates incrementally
+- how AST parsing works
+- how LSP is used
+- how embeddings are used
+- how summaries are generated
+- how context is retrieved
+- how stale summaries are invalidated
+- how the agent avoids missing critical files
+- how it handles huge repos
+- how it handles generated code
+- how it handles conflicting conventions
+- how it learns architecture rules
+
+==================================================
+12. VERIFICATION AND PROOF ENGINE
+==================================================
+
+Design the proof-first verification engine.
+
+The system must answer these questions for every completed build:
+
+1. What was built?
+2. What changed?
+3. Why was it built this way?
+4. How do we know it works?
+5. What user flows were tested?
+6. What visual states were inspected?
+7. What APIs were verified?
+8. What database changes were verified?
+9. What security risks were checked?
+10. What performance risks were checked?
+11. What can still break?
+12. How do we deploy it?
+13. How do we roll it back?
+
+Verification should include:
+- build checks
+- TypeScript/type checks
+- lint checks
+- unit tests
+- integration tests
+- E2E tests
+- browser automation
+- API contract checks
+- database migration checks
+- visual regression checks
+- accessibility checks
+- performance/lighthouse checks
+- security scans
+- dependency scans
+- secret scans
+- deployment preview checks
+- smoke tests
+- rollback simulation
+
+Design the Proof Report format.
+
+The Proof Report should include:
+- summary
+- preview URL
+- screenshots
+- videos if relevant
+- changed files
+- architecture decisions
+- tests run
+- test logs
+- browser flows tested
+- bugs discovered
+- bugs fixed
+- remaining risks
+- human review required
+- deployment checklist
+- rollback checklist
+
+The Proof Report should be so good that a senior engineer can review it quickly and trust the work.
+
+==================================================
+13. LONG-RUNNING AUTONOMY
+==================================================
+
+Design long-running autonomous sessions.
+
+The system must handle tasks that run for minutes or hours.
+
+It should:
+- checkpoint progress
+- resume after crashes
+- keep a task journal
+- avoid repeating failed actions
+- spawn subtasks
+- kill bad branches
+- preserve useful artifacts
+- escalate only when needed
+- summarize progress
+- continue after user comes back
+- pause safely
+- cancel safely
+- retry intelligently
+- maintain state across sessions
+
+Define:
+- task state machine
+- checkpoint format
+- run journal format
+- retry policy
+- branch kill policy
+- escalation policy
+- human approval policy
+- autonomy levels
+- progress update format
+- crash recovery model
+- loop detection model
+
+Autonomy levels:
+1. Explain only
+2. Plan only
+3. Edit with approval
+4. Build in sandbox
+5. Run tests and self-fix
+6. Deploy preview
+7. Open PR
+8. Auto-merge low-risk changes
+9. Production deploy only after approval
+10. Fully autonomous maintenance mode with strict guardrails
+
+Improve these levels if needed.
+
+==================================================
+14. HUMAN CONTROL CENTER
+==================================================
+
+Design the UI/UX for controlling the system.
+
+Do not make it only a chatbox.
+
+Design a command center where the user can see and control:
+
+- product capsule
+- requirements
+- assumptions
+- design brief
+- app blueprint
+- active agents
+- build universes
+- live preview
+- screenshots
+- visual QA report
+- runtime errors
+- test results
+- code diff
+- proof report
+- memory updates
+- deployment status
+- rollback plan
+
+Screens:
+1. Command Home
+2. Product Capsule Screen
+3. Design Brief Screen
+4. Architecture Blueprint Screen
+5. Live Build Timeline
+6. Parallel Universe Comparison
+7. Preview + Browser Control
+8. Visual QA Panel
+9. Runtime Debug Panel
+10. Test/Proof Panel
+11. Code Diff Panel
+12. Agent Activity Journal
+13. Memory/Rules Editor
+14. Deployment Panel
+15. Human Approval Panel
+16. Team Review Panel
+17. Enterprise Audit Panel
+
+Explain the UX.
+
+The user should feel:
+“I am directing a product-building machine.”
+
+Not:
+“I am chatting with a bot.”
+
+==================================================
+15. MEMORY AND LEARNING SYSTEM
+==================================================
+
+Design memory that actually improves output quality.
+
+Memory should learn:
+- user product taste
+- user UI taste
+- accepted designs
+- rejected designs
+- preferred frameworks
+- preferred component libraries
+- preferred animation style
+- preferred copywriting tone
+- preferred architecture style
+- team coding rules
+- project conventions
+- recurring bugs
+- flaky tests
+- failed fixes
+- deployment issues
+- security constraints
+- business preferences
+- product assumptions
+- previous successful builds
+
+Memory levels:
+- session memory
+- project memory
+- user memory
+- team memory
+- organization memory
+- global pattern memory
+- design pattern memory
+- framework-specific memory
+
+For each memory item:
+- content
+- scope
+- source
+- confidence
+- evidence
+- expiry/staleness
+- retrieval conditions
+- edit/delete controls
+- privacy controls
+
+Define:
+- what gets saved automatically
+- what requires confirmation
+- what should never be saved
+- how stale memory is handled
+- how memory conflicts are resolved
+- how memory influences future generations
+
+==================================================
+16. PLUGIN, TOOL, AND ECOSYSTEM LAYER
+==================================================
+
+Design the integration ecosystem.
+
+The system should support:
+- GitHub
+- GitLab
+- Bitbucket
+- Vercel
+- Netlify
+- Railway
+- Render
+- Fly.io
+- AWS
+- GCP
+- Azure
+- Supabase
+- Firebase
+- Neon
+- PlanetScale
+- Prisma
+- Drizzle
+- Stripe
+- LemonSqueezy
+- Clerk
+- Auth.js
+- Supabase Auth
+- Resend
+- SendGrid
+- PostHog
+- Mixpanel
+- Sentry
+- Datadog
+- Linear
+- Jira
+- Slack
+- Discord
+- Figma
+- Storybook
+- Docker
+- Kubernetes
+- Terraform
+- browser automation
+- local terminal
+- cloud sandboxes
+- package registries
+- design systems
+- component libraries
+
+Design:
+- tool registry
+- tool schemas
+- permission model
+- plugin SDK
+- plugin marketplace
+- tool sandboxing
+- audit logs
+- organization policy controls
+- integration health checks
+
+==================================================
+17. SECURITY ARCHITECTURE
+==================================================
+
+Design security in depth.
+
+Include:
+- sandbox isolation
+- container/microVM execution
+- network restrictions
+- filesystem restrictions
+- command allowlist/denylist
+- secret vault
+- environment variable redaction
+- scoped credentials
+- temporary tokens
+- dependency supply-chain scanning
+- malicious package detection
+- prompt injection defense
+- repo-instruction trust model
+- untrusted code handling
+- audit logs
+- enterprise SSO/RBAC
+- human approval gates
+- production deployment restrictions
+- data retention policies
+- compliance considerations
+
+Especially explain:
+- how the system prevents malicious instructions inside a repo from controlling the agent
+- how it prevents secret leakage
+- how it prevents dangerous shell commands
+- how it handles untrusted generated code
+- how it safely runs user projects
+
+==================================================
+18. DEPLOYMENT AND INFRASTRUCTURE ARCHITECTURE
+==================================================
+
+Design the infrastructure for running this platform at scale.
+
+Include:
+- control plane
+- worker plane
+- sandbox plane
+- preview deployment plane
+- artifact storage
+- event bus
+- queues
+- databases
+- vector stores
+- code graph storage
+- log storage
+- observability
+- metrics
+- tracing
+- billing/cost tracking
+- autoscaling
+- GPU/CPU planning if relevant
+- multi-tenant isolation
+- enterprise self-hosting
+- region isolation
+- disaster recovery
+
+Explain:
+- how sandboxes are provisioned
+- how builds are isolated
+- how preview URLs are generated
+- how logs/artifacts are stored
+- how long-running jobs survive crashes
+- how costs are controlled
+- how enterprise customers can self-host
+
+==================================================
+19. DATA MODEL
+==================================================
+
+Provide a concrete database schema.
+
+Include tables/entities for:
+
+- users
+- organizations
+- teams
+- projects
+- repositories
+- repo_connections
+- product_capsules
+- design_briefs
+- app_blueprints
+- build_universes
+- sandbox_runs
+- runtime_sessions
+- browser_sessions
+- screenshots
+- visual_qa_reports
+- verification_reports
+- proof_reports
+- agent_runs
+- agent_outputs
+- code_graph_nodes
+- code_graph_edges
+- project_rules
+- memory_items
+- tool_permissions
+- integration_connections
+- deployment_records
+- audit_logs
+- human_feedback
+- approval_requests
+- task_journals
+- checkpoints
+- cost_records
+
+Use SQL-like schema and JSON schemas where useful.
+
+==================================================
+20. API AND EVENT DESIGN
+==================================================
+
+Define backend APIs and event flows.
+
+APIs:
+- create product capsule
+- update requirements
+- generate design brief
+- generate app blueprint
+- start build universes
+- get build universe status
+- run visual QA
+- run browser QA
+- run verification
+- apply patch
+- request human approval
+- create preview deployment
+- create proof report
+- create PR
+- deploy production
+- rollback deployment
+- update memory
+- update project rules
+- install plugin
+- grant tool permission
+
+Events:
+- ProductCapsuleCreated
+- RequirementsClarified
+- DesignBriefGenerated
+- BlueprintGenerated
+- BuildUniverseStarted
+- SandboxProvisioned
+- CodeGenerated
+- DevServerStarted
+- PreviewAvailable
+- BrowserQAStarted
+- RuntimeErrorDetected
+- VisualIssueDetected
+- PatchApplied
+- TestsStarted
+- VerificationPassed
+- VerificationFailed
+- UniverseScored
+- WinningUniverseSelected
+- HumanApprovalRequested
+- HumanApproved
+- PreviewDeployed
+- PRCreated
+- MemoryUpdated
+- ProofReportGenerated
+- TaskCompleted
+- TaskFailed
+
+For each event:
+- payload
+- producer
+- consumers
+- purpose
+
+==================================================
+21. AI PROMPTING AND AGENT SYSTEM MESSAGES
+==================================================
+
+Design the internal prompting system.
+
+Provide system prompts for key agents:
+
+- Orchestrator Agent
+- Intent Analyst
+- Product Manager Agent
+- UX Architect
+- Visual Design Director
+- App Architect
+- Frontend Builder
+- Backend Builder
+- Database Engineer
+- Test Engineer
+- Browser QA Agent
+- Visual Critic
+- Debugger Agent
+- Security Reviewer
+- Performance Reviewer
+- Architecture Reviewer
+- Deployment Agent
+- Proof Report Writer
+- Memory Learner
+
+Each prompt should include:
+- role
+- objective
+- input artifacts
+- allowed tools
+- output format
+- constraints
+- failure handling
+- quality bar
+- anti-hallucination rules
+
+Also design:
+- prompt layering
+- context injection
+- memory injection
+- tool result injection
+- safety instruction priority
+- project constitution injection
+- retrieval summarization
+- context compression strategy
+
+==================================================
+22. FRAMEWORK STRATEGY
+==================================================
+
+Define which frameworks/stacks the system should support first and why.
+
+Consider:
+- Next.js
+- React
+- Vue
+- Svelte
+- Remix
+- Astro
+- Node/Express/Nest
+- FastAPI
+- Django
+- Rails
+- Laravel
+- Supabase
+- Firebase
+- PostgreSQL
+- Prisma
+- Drizzle
+- Tailwind
+- shadcn/ui
+- Radix
+- Framer Motion
+- Stripe
+- Clerk
+- Auth.js
+- Vercel
+- Docker
+
+Do not be generic.
+Explain which stack makes the best initial “world-class vibe coding” experience and why.
+
+Then explain how the architecture expands to other stacks.
+
+==================================================
+23. MODES OF OPERATION
+==================================================
+
+Design different modes:
+
+1. Greenfield Product Mode
+   - vague idea to full product
+
+2. Existing Repo Mode
+   - add features to real codebase
+
+3. Bug Hunter Mode
+   - reproduce and fix bugs
+
+4. UI Polish Mode
+   - make existing UI premium
+
+5. Refactor Mode
+   - clean architecture without breaking behavior
+
+6. Migration Mode
+   - framework/library/database migration
+
+7. Incident Mode
+   - production issue investigation
+
+8. Agency Mode
+   - build client apps quickly with brand/taste profiles
+
+9. Enterprise Mode
+   - governed autonomous engineering
+
+10. Maintenance Mode
+   - continuous low-risk improvements
+
+For each mode:
+- user input
+- internal workflow
+- autonomy level
+- verification requirements
+- output
+
+==================================================
+24. COMPETITIVE ADVANTAGE
+==================================================
+
+Explain how this beats existing tools.
+
+Compare against:
+- Claude Code
+- Cursor
+- GitHub Copilot
+- Replit Agent
+- Devin
+- Lovable
+- Bolt
+- v0
+- Windsurf
+
+Do not make shallow comparisons.
+Compare architecture.
+
+Categories:
+- repo understanding
+- vibe coding
+- UI taste
+- autonomy
+- self-debugging
+- deployment
+- proof
+- memory
+- large task execution
+- multi-agent orchestration
+- visual QA
+- full-stack correctness
+- enterprise safety
+
+Then define the moat.
+
+The moat must NOT be:
+“better model.”
+
+The moat should be:
+- product execution loop
+- visual taste engine
+- runtime self-debugging
+- parallel build universes
+- proof-first verification
+- memory system
+- design system intelligence
+- sandbox infrastructure
+- deployment integrations
+- developer trust layer
+- ecosystem/plugins
+- data flywheel from successful builds
+
+==================================================
+25. EXTREME ROADMAP
+==================================================
+
+Design the full roadmap with no mercy.
+
+Phases:
+1. Prototype
+2. Alpha
+3. Private beta
+4. Public beta
+5. Team product
+6. Enterprise product
+7. Marketplace
+8. Autonomous maintenance
+9. Full AI software studio
+10. AI-native engineering organization
+
+For each phase:
+- features
+- technical milestones
+- research problems
+- infra requirements
+- user experience milestones
+- success metrics
+
+Do not cut ambition.
+Assume serious engineering resources.
+
+==================================================
+26. EVALUATION METRICS
+==================================================
+
+Define metrics for whether this system is truly world-class.
+
+Include:
+- prompt-to-running-app success rate
+- prompt-to-deployed-preview success rate
+- visual quality score
+- user edit distance
+- manual intervention count
+- runtime bug count
+- self-debug success rate
+- test pass rate
+- E2E pass rate
+- deployment success rate
+- time to first preview
+- time to polished product
+- architecture violation rate
+- security issue rate
+- regression rate
+- user trust score
+- developer acceptance rate
+- PR acceptance rate
+- retention
+- viral sharing rate
+- cost per successful build
+- universe win-rate distribution
+- memory usefulness rate
+
+Define how each metric is measured.
+
+==================================================
+27. FAILURE MODES AND HARD PROBLEMS
+==================================================
+
+Be brutally honest.
+
+Analyze:
+- why this could fail
+- hardest technical problems
+- hardest product problems
+- hardest UX problems
+- hardest infra problems
+- hardest AI-agent problems
+- hardest security problems
+- hardest cost problems
+- hardest trust problems
+- where agents will still hallucinate
+- where visual taste will fail
+- where users will get frustrated
+- where generated apps will be weak
+- where enterprise adoption will be blocked
+
+Then propose architectural solutions.
+
+Do not weaken the ambition.
+Strengthen the architecture.
+
+==================================================
+28. FINAL REFINED BLUEPRINT
+==================================================
+
+After all the above, produce the final refined architecture.
+
+Include:
+- final product thesis
+- final product name
+- final one-line promise
+- final architecture diagram
+- final core loop
+- final internal object model
+- final agent design
+- final parallel universe design
+- final visual taste engine
+- final runtime debugging system
+- final verification/proof engine
+- final memory system
+- final security model
+- final UI/UX
+- final infrastructure
+- final moat
+- final “why this wins” explanation
+
+The final design should be strong enough that someone reading it says:
+
+“This is not a coding assistant. This is an AI-native product-building operating system.”
+
+==================================================
+OUTPUT STYLE
+==================================================
+
+Be direct.
+Be technical.
+Be specific.
+Use diagrams.
+Use schemas.
+Use concrete examples.
+Use tables where helpful.
+Use pseudo-code where helpful.
+Do not give motivational fluff.
+Do not give generic startup advice.
+Do not reduce scope for MVP.
+Do not be safe or boring.
+Do not copy existing products.
+Design the strongest possible system.
+
+Final objective:
+
+Design the world’s best AI vibe-coding architecture — a system that can take a vague product idea and autonomously create a beautiful, working, tested, deployed, reviewable software product with proof.
+
+Now produce the architecture.
